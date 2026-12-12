@@ -7,7 +7,7 @@
   --line: #D9DED4;
   --line-bright: #BFCBC1;
   --text: #202923;
-  --muted: #68736B;
+  --muted: #626D65;
   --quiet: #59665D;
   --accent: #C5E878;
   --accent-dark: #244638;
@@ -880,9 +880,12 @@ button:focus-visible {
 
 .experience-list {
   border-top: 1px solid var(--line);
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
-.experience-list > div {
+.experience-list > li {
   display: grid;
   min-height: 61px;
   grid-template-columns: 44px 1fr;
@@ -915,6 +918,7 @@ button:focus-visible {
 
 .contact-copy > p:last-child {
   margin-top: 19px;
+  color: var(--quiet);
 }
 
 .contact-list {
